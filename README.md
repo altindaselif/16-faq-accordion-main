@@ -10,8 +10,8 @@ This is a FAQ Accordion that you can use on your websites.
 
 ## Links
 
-- **GitHub Repository:** [View Code](https://github.com/altindaselif/tip-calculator-app-main)
-- **Live Demo:** [View Live Site](https://altindaselif.github.io/tip-calculator-app-main/)
+- **GitHub Repository:** [View Code](https://github.com/altindaselif/16-faq-accordion-main)
+- **Live Demo:** [View Live Site](https://altindaselif.github.io/16-faq-accordion-main/)
 
 ## Built With
 
