@@ -1,0 +1,190 @@
+:root {
+  /* Colors */
+  --white: #fff;
+  --black: #000;
+  --purple-950: #301534;
+  --purple-600: #8b6990;
+  --purple-100: #f8eeff;
+  --violet-600: #ad28eb;
+
+  /* Typography - Font Family */
+  --font-family: "Work Sans", sans-serif;
+
+  /* Text Presets */
+  /* Weight Size/Line-Height Family */
+  --tp-1: 700 5.6rem/6.6rem var(--font-family);
+  --tp-2: 600 1.8rem/2.1rem var(--font-family);
+  --tp-3: 400 1.6rem/2.4rem var(--font-family);
+
+  /* Spacing */
+  --spacing-500: 4rem;
+  --spacing-400: 3.2rem;
+  --spacing-300: 2.4rem;
+  --spacing-200: 1.6rem;
+  --spacing-100: 0.8rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* font-size: 10px; */
+  /* 10px / 16px = 0.625 = 62.5% */
+  /* Percentage of user's browser font-size setting */
+  font-size: 62.5%;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--purple-100);
+  background-image: url("images/background-pattern-desktop.svg");
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: 100% auto;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 60rem;
+  background-color: var(--white);
+  border-radius: 1.6rem;
+  padding: var(--spacing-500);
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-300);
+  margin-bottom: var(--spacing-100);
+}
+
+.header-icon {
+  width: 4rem;
+  height: 4rem;
+}
+
+.header-heading,
+.question-title,
+.question-button-icon {
+  color: var(--purple-950);
+}
+
+.header-heading {
+  font: var(--tp-1);
+}
+
+.question-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+  padding-bottom: var(--spacing-300);
+}
+
+.question-container:not(:last-child) {
+  border-bottom: 0.1rem solid var(--purple-100);
+}
+
+.question-container.active .question-plus-button {
+  display: none;
+}
+
+.question-container.active .question-minus-button,
+.question-container.active .answer {
+  display: block;
+}
+
+.question-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question-title {
+  font: var(--tp-2);
+}
+
+.question-button-container {
+  display: flex;
+  align-items: center;
+}
+
+.question-button {
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.question-minus-button {
+  display: none;
+}
+
+.answer {
+  display: none;
+  font: var(--tp-3);
+  color: var(--purple-600);
+}
+
+/* rem and em do NOT depend on html font-size in media queries! Instead, 1rem = 1em = 16px */
+/* Tablet = 768px = 48em */
+/* Mobile = 384px = 24em */
+
+/******************************************/
+/* BELOW 768px (Tablet) */
+/******************************************/
+@media (max-width: 48em) {
+  /* Desktop layout applies to tablet screens. */
+}
+
+/******************************************/
+/* BELOW 384px (Mobile) */
+/******************************************/
+@media (max-width: 24em) {
+  body {
+    padding: 4.8rem var(--spacing-300);
+    background-image: url("images/background-pattern-mobile.svg");
+  }
+
+  .main-container {
+    width: 100%;
+    max-width: 32.7rem;
+    border-radius: 0.8rem;
+    padding: var(--spacing-300);
+  }
+
+  .header-container {
+    margin-bottom: 0;
+  }
+
+  .header-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .header-heading {
+    font-size: 3.2rem;
+  }
+
+  .question-title {
+    font-size: 1.6rem;
+  }
+
+  .answer {
+    font-size: 1.4rem;
+  }
+}
