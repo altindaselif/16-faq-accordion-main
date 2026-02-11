@@ -96,11 +96,29 @@ body {
   border-bottom: 0.1rem solid var(--purple-100);
 }
 
-.question-container.active .question-plus-button {
+.question-toggle-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-minus-icon,
+.answer {
   display: none;
 }
 
-.question-container.active .question-minus-button,
+.question-container.active .button-plus-icon {
+  display: none;
+}
+
+.question-container.active .button-minus-icon {
+  display: block;
+}
+
 .question-container.active .answer {
   display: block;
 }
